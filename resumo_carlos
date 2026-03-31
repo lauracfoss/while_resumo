@@ -1,0 +1,44 @@
+- WHILE -
+
+> Ele é usado quando não temos certeza do número de repetições exato q serão necessários.
+
+- Pode ser uma quantidade qualquer: enquanto o usuário quiser apresentar valores, ele vai aceitar.
+- Sempre que a expressão lógica der true ele vai continuar executando.
+
+Exemplo 1 - estrutura:
+
+public static void main (String [] args) {
+
+   Scanner s = new Scanner (System.in);
+
+   int soma = 0;
+   int cont = 0;
+
+   System.out.println("Ler um número? Sim / Não");
+    String continua = s.next();
+
+   while ( continua.equalsIgnoreCase ("Sim")  ){
+
+     System.out.println ("Informe um valor: ");
+      int valor = s.nextInt;
+
+      soma = soma + valor;
+        cont++;
+     System.out.println ("Ler um número? Sim / Não");
+      continua = s.next();
+     
+   }
+   System.out.println ("A média é: " + (soma/cont));
+}
+
+Exemplo 2 - estrutura:
+
+int i = 1;
+
+while (int <= 10) {
+
+ i++;
+
+}
+
+
